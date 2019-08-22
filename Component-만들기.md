@@ -40,7 +40,7 @@ yo things:scene-component #canvas 기반 컴포넌트
 yo things:scene-html-component #HTML 기반 컴포넌트
 ```
 
-> NOTE 컴포넌트 이름에 JavaScript 키워드를 사용하지 않도록 주의합니다.
+> **NOTE** 컴포넌트 이름에 JavaScript 키워드를 사용하지 않도록 주의합니다.
 
 컴포넌트를 생성하면 `src` 디렉토리에 컴포넌트 이름으로 스크립트 파일이 생성되고 `index.js` 파일에 임포트됩니다.  
 
