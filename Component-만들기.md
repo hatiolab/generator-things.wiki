@@ -15,7 +15,7 @@ npm install -g yo yarn generator-things
 먼저 작업할 디렉토리를 만듭니다.
 
 ```bash
-mkdir things-scene-switch #디렉토리명은 'things-scene-' 으로 시작해야함
+mkdir things-scene-switch
 ```
 
 디렉토리로 이동하여 새 컴포넌트 프로젝트를 만듭니다.
