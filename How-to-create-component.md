@@ -25,7 +25,7 @@ yo things:incubator #create a new component project
 ```
 
 `yo things:incubator` This command creates a basic framework for your project. You can also configure multiple components in one project.
-The structure of a component can be roughly divided into ** component source **, ** template **, and ** editor **. 
+The structure of a component can be roughly divided into **component source**, **template**, and **editor**. 
 
 ### Create component source
 
